@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Privacy Policy — Argus</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Argus</div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+      </ul>
+    </nav>
+    <div class="header-right">
+      <button id="signupBtnSmall2">Sign up</button>
+      <div class="profile-icon"></div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 class="section-title">Privacy Policy</h1>
+    <p class="section-text">This is a placeholder Privacy Policy page. Replace with your formal policy copy.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom container">
+      <p>© <span id="year-privacy"></span> Argus. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year-privacy').textContent = new Date().getFullYear();
+    const sb = document.getElementById('signupBtnSmall2');
+    if (sb) sb.addEventListener('click', ()=>{ window.location.href='https://example.com/signup'; });
+  </script>
+</body>
+</html>

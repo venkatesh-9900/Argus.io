@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Terms & Conditions — Argus</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="logo">Argus</div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+      </ul>
+    </nav>
+    <div class="header-right">
+      <button id="signupBtnSmall">Sign up</button>
+      <div class="profile-icon"></div>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 class="section-title">Terms & Conditions</h1>
+    <p class="section-text">This is a placeholder Terms & Conditions page. Replace with your formal copy.</p>
+    <p class="section-text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. ...</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-bottom container">
+      <p>© <span id="year-terms"></span> Argus. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year-terms').textContent = new Date().getFullYear();
+    // signup button behavior
+    const sb = document.getElementById('signupBtnSmall');
+    if (sb) sb.addEventListener('click', ()=>{ window.location.href='https://example.com/signup'; });
+  </script>
+</body>
+</html>

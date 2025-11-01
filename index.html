@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Argus</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+  <header class="header">
+    <div class="header-left">
+      <div class="logo">Argus</div>
+      <div class="menu-toggle">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+      <div class="theme-placeholder" aria-hidden="true"></div>
+    </div>
+
+    <nav class="nav" aria-label="Main Navigation">
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#products">Explore</a></li>
+        <li><a href="#studio">Studio</a></li>
+        <li><a href="#care">Support</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-right">
+      <button id="signupBtn" aria-label="Sign up">
+        Sign up
+        <div class="arrow-wrapper"><div class="arrow" aria-hidden="true"></div></div>
+      </button>
+      <div class="profile-icon" title="Profile"></div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1 class="animate-up">Beautiful website design,<br>made effortless</h1>
+      <p class="animate-up">Create your own website with an intuitive drag and drop editor, no-code design features and innovative AI tools.</p>
+      <button class="cta-btn animate-up">Start Exploring</button>
+    </div>
+  </section>
+
+  <!-- PROMO STRIP (inspired layout) -->
+  <section class="promo-strip">
+    <div class="promo-inner">
+      <div class="promo-card">
+        <h3>Argus Studio</h3>
+        <p>Design faster with drag & drop components and smart templates built for creators.</p>
+      </div>
+      <div class="promo-card">
+        <h3>Seamless Hosting</h3>
+        <p>Publish your site with confidence — fast, secure, and scalable infrastructure included.</p>
+      </div>
+      <div class="promo-card">
+        <h3>AI Design Assistant</h3>
+        <p>Turn ideas into layouts with powerful AI tools that help you iterate faster.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT HIGHLIGHTS (grid similar style) -->
+  <section id="products" class="section products">
+    <div class="content">
+      <h2>Featured products</h2>
+      <p class="lead">Handpicked tools and templates to get you started — clean, fast, and beautiful.</p>
+
+      <div class="product-grid">
+        <article class="card product">
+          <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=7b9bf4f3b05b2a67b2f24b1b1f3e8a40" alt="Studio Preview">
+          <div class="card-body">
+            <h4>Argus Studio</h4>
+            <p>Intuitive site builder with adaptive grid system and live editing tools.</p>
+            <div class="card-actions">
+              <a href="#" class="link-btn">Learn more →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product">
+          <img src="https://images.unsplash.com/photo-1509395176047-4a66953fd231?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=2e0dc9b3c74f3a4d4e1b6b3f9f7e1a66" alt="Hosting servers">
+          <div class="card-body">
+            <h4>Managed Hosting</h4>
+            <p>Global CDN, automatic backups and single-click SSL — built for scale.</p>
+            <div class="card-actions">
+              <a href="#" class="link-btn">Explore hosting →</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card product">
+          <img src="https://eleven-public-cdn.elevenlabs.io/payloadcms/enbhi77efsu-DALL%C3%82%C2%B7E%202024-11-15%2012.11.00%20-%20An%20illustration%20of%20a%20customer%20support%20AI%20assistant%20represented%20as%20a%20sleek,%20glowing%20humanoid%20robot%20with%20a%20friendly%20expression.%20The%20assistant%20is%20situate.webp" alt="AI assistant">
+          <div class="card-body">
+            <h4>AI Design</h4>
+            <p>Generate page layouts, color palettes and content suggestions instantly.</p>
+            <div class="card-actions">
+              <a href="#" class="link-btn">Try AI →</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+    </section>
+
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-inner">
+      <div>
+        <h3>Get started with Argus</h3>
+        <p>Use our free trial to build a modern portfolio, shop or blog — instantly responsive and accessible.</p>
+      </div>
+      <div>
+        <button class="cta-outline" id="startTrial">Start free trial</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- STUDIO FEATURE ROWS -->
+  <section id="studio" class="section feature-rows">
+    <div class="feature">
+      <div class="feature-text">
+        <h2>Fast, accessible websites</h2>
+        <p>Built for performance. Every theme is optimized for speed and accessibility so your pages load quickly for everyone.</p>
+      </div>
+      <div class="feature-media">
+        <img src="https://images.unsplash.com/photo-1523293832237-3a6c1e4590b8?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=8b1b35c7f1a9c8c2f8a3f7f1a1c2f3e2" alt="Performance">
+      </div>
+    </div>
+
+    <div class="feature reverse">
+      <div class="feature-text">
+        <h2>Secure by design</h2>
+        <p>Automatic security updates, HTTPS everywhere, and granular permissions make site management simple and safe.</p>
+      </div>
+      <div class="feature-media">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=1d7dc4e0cbc0f8b1e7d2f3e1f8b2c3d4" alt="Security">
+      </div>
+    </div>
+  </section>
+
+  <!-- SUPPORT / CONTACT -->
+  <section id="care" class="support-section">
+    <div class="support-inner">
+      <div>
+        <h3>Need help?</h3>
+        <p>Our support team and knowledge base are available 24/7 to help you every step of the way.</p>
+      </div>
+      <div>
+        <a href="support.html" class="link-btn">Contact support →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" id="contact">
+    <div class="footer-content">
+      <div class="footer-top">
+        <div class="footer-logo">Argus</div>
+        <div class="footer-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms & Conditions</a>
+          <a href="support.html">Support</a>
+          <a href="Rights.html">All Rights reserved</a>
+          <a href="about.html">About Us</a>
+        </div>
+      </div>
+
+      <div class="footer-middle">
+        <div class="socials">
+          <a href="#" aria-label="Facebook"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt="Facebook"></a>
+          <a href="#" aria-label="Instagram"><img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" alt="Instagram"></a>
+          <a href="#" aria-label="Twitter"><img src="https://cdn-icons-png.flaticon.com/512/733/733558.png" alt="Twitter"></a>
+        </div>
+      </div>
+
+      <p class="copyright">© 2025 Argus Inc. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
